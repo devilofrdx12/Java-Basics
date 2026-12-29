@@ -1,5 +1,5 @@
 import java.util.*;
-public class Main
+public class PalindromeInt
 {
     public static void main(String[] reverse)
     {
